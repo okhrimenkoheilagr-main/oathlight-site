@@ -282,7 +282,7 @@
     "blocks": [
      [
       "p",
-      "Google Tasks zu verbinden ist freiwillig. Es wird auf Android im Bereich „Konto“ auf dem Tab des Helden angeboten, und Oathlight bittet Google erst dann um reinen Lesezugriff auf deine Aufgaben (die Berechtigung tasks.readonly), wenn du auf Verbinden tippst."
+      "Google Tasks zu verbinden ist freiwillig. Es wird auf Android direkt nach dem Benennen deines ersten Helden, an einem leeren Tag unter „Aufgaben“ und im Bereich „Konto“ auf dem Tab des Helden angeboten, und Oathlight bittet Google erst dann um reinen Lesezugriff auf deine Aufgaben (die Berechtigung tasks.readonly), wenn du auf Verbinden tippst."
      ],
      [
       "p",
@@ -461,7 +461,7 @@
     "blocks": [
      [
       "p",
-      "Die Stufen 1 bis 12 sind kostenlos. Ab Stufe 13 geht der Weg mit einem Abo weiter, das über Google Play abgeschlossen wird – monatlich oder jährlich. Vor dem Kauf zeigt Google Play den genauen Preis in deiner Währung, einschließlich Steuern."
+      "Die Stufen 1 bis 12 sind kostenlos. Ab Stufe 13 gehen das Wachstum deines Helden – Erfahrung, neue Stufen und Gestalten – und das Lagerfeuer mit einem Abo weiter, das über Google Play abgeschlossen wird – monatlich oder jährlich. Aufgaben planen und abhaken bleibt auf jeder Stufe kostenlos. Vor dem Kauf zeigt Google Play den genauen Preis in deiner Währung, einschließlich Steuern."
      ],
      [
       "ul",
@@ -469,7 +469,7 @@
        "Das Abo verlängert sich am Ende jedes Zeitraums automatisch, bis du es kündigst.",
        "Kündigen kannst du jederzeit in Google Play: *Play Store → dein Profil → Zahlungen und Abos → Abos*. Es gilt bis zum Ende des bereits bezahlten Zeitraums. Das Löschen deines Oathlight-Kontos kündigt es nicht.",
        "Zahlungen, Verlängerungen und Erstattungen wickelt Google Play nach seinen eigenen Bedingungen ab. Wenn etwas schiefgegangen ist, schreib auch uns.",
-       "Endet ein Abo, wird dir nichts genommen: Held, Stufen und Aufgaben bleiben, wie sie sind, und bleiben sichtbar; neue Aufgaben und Erfahrung warten, bis du wieder ein Abo abschließt.",
+       "Hast du ab Stufe 13 kein Abo oder endet eines, wird dir nichts genommen: Deine Aufgaben funktionieren vollständig weiter, und Held, Stufen und Erfahrung bleiben, wie sie sind. Aufgaben, die ohne Abo erledigt werden, bringen keine Erfahrung, weder damals noch später; das Lagerfeuer wartet, bis du wieder ein Abo abschließt.",
        "Ändert sich der Preis, informiert dich Google Play vorab, und wo deine Zustimmung nötig ist, gilt der neue Preis erst, wenn du ihn annimmst.",
        "Wir können einem Konto kostenlosen Zugang geben, zum Beispiel Menschen, die Oathlight vor dem Start getestet haben."
       ]

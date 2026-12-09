@@ -282,7 +282,7 @@
     "blocks": [
      [
       "p",
-      "Conectar Google Tasks es opcional. Se ofrece en Android en la sección «Cuenta» de la pestaña del héroe, y Oathlight solo pide a Google acceso de lectura a tus tareas (el permiso tasks.readonly) cuando tocas Conectar."
+      "Conectar Google Tasks es opcional. Se ofrece en Android justo después de nombrar a tu primer héroe, en un día vacío de «Tareas» y en la sección «Cuenta» de la pestaña del héroe, y Oathlight solo pide a Google acceso de lectura a tus tareas (el permiso tasks.readonly) cuando tocas Conectar."
      ],
      [
       "p",
@@ -461,7 +461,7 @@
     "blocks": [
      [
       "p",
-      "Los niveles del 1 al 12 son gratis. A partir del nivel 13, el camino sigue con una suscripción contratada a través de Google Play, mensual o anual. Antes de comprar, Google Play muestra el precio exacto en tu moneda, con los impuestos incluidos."
+      "Los niveles del 1 al 12 son gratis. A partir del nivel 13, el crecimiento de tu héroe —la experiencia, los nuevos niveles y las formas— y la hoguera siguen con una suscripción contratada a través de Google Play, mensual o anual. Planificar y marcar tareas sigue siendo gratis en cualquier nivel. Antes de comprar, Google Play muestra el precio exacto en tu moneda, con los impuestos incluidos."
      ],
      [
       "ul",
@@ -469,7 +469,7 @@
        "La suscripción se renueva automáticamente al final de cada periodo hasta que la canceles.",
        "Puedes cancelarla en cualquier momento en Google Play: *Play Store → tu perfil → Pagos y suscripciones → Suscripciones*. Sigue activa hasta el final del periodo ya pagado. Eliminar tu cuenta de Oathlight no la cancela.",
        "Los pagos, las renovaciones y los reembolsos los gestiona Google Play según sus propias condiciones. Si algo salió mal, escríbenos también.",
-       "Si una suscripción termina, no se te quita nada: tu héroe, tus niveles y tus tareas siguen como están y a la vista; las tareas nuevas y la experiencia esperan a que vuelvas a suscribirte.",
+       "Si después del nivel 12 no tienes suscripción, o la tuya termina, no se te quita nada: tus tareas siguen funcionando por completo, y tu héroe, tus niveles y tu experiencia se quedan como están. Las tareas hechas sin suscripción no dan experiencia, ni entonces ni después; la hoguera espera a que vuelvas a suscribirte.",
        "Si el precio cambia, Google Play te avisa con antelación y, cuando se requiere tu consentimiento, el nuevo precio solo se aplica cuando lo aceptas.",
        "Podemos dar acceso gratuito a una cuenta; por ejemplo, a quienes probaron Oathlight antes de su lanzamiento."
       ]

@@ -282,7 +282,7 @@
     "blocks": [
      [
       "p",
-      "Connecter Google Tasks est facultatif. C’est proposé sur Android dans la section « Compte » de l’onglet du héros, et Oathlight ne demande à Google un accès en lecture seule à tes tâches (l’autorisation tasks.readonly) que lorsque tu touches Connecter."
+      "Connecter Google Tasks est facultatif. C’est proposé sur Android juste après avoir nommé ton premier héros, sur une journée vide dans « Tâches » et dans la section « Compte » de l’onglet du héros, et Oathlight ne demande à Google un accès en lecture seule à tes tâches (l’autorisation tasks.readonly) que lorsque tu touches Connecter."
      ],
      [
       "p",
@@ -461,7 +461,7 @@
     "blocks": [
      [
       "p",
-      "Les niveaux 1 à 12 sont gratuits. À partir du niveau 13, la route continue avec un abonnement souscrit via Google Play, mensuel ou annuel. Avant l’achat, Google Play affiche le prix exact dans ta devise, taxes comprises."
+      "Les niveaux 1 à 12 sont gratuits. À partir du niveau 13, la croissance de ton héros — l’expérience, les nouveaux niveaux et les formes — et le feu de camp continuent avec un abonnement souscrit via Google Play, mensuel ou annuel. Planifier et cocher des tâches reste gratuit à tout niveau. Avant l’achat, Google Play affiche le prix exact dans ta devise, taxes comprises."
      ],
      [
       "ul",
@@ -469,7 +469,7 @@
        "L’abonnement se renouvelle automatiquement à la fin de chaque période jusqu’à ce que tu l’annules.",
        "Tu peux l’annuler à tout moment dans Google Play : *Play Store → ton profil → Paiements et abonnements → Abonnements*. Il reste actif jusqu’à la fin de la période déjà payée. Supprimer ton compte Oathlight ne l’annule pas.",
        "Les paiements, renouvellements et remboursements sont gérés par Google Play selon ses propres conditions. Si quelque chose s’est mal passé, écris-nous aussi.",
-       "Si un abonnement prend fin, rien ne t’est retiré : ton héros, tes niveaux et tes tâches restent tels quels et visibles ; les nouvelles tâches et l’expérience attendent que tu te réabonnes.",
+       "Sans abonnement après le niveau 12, ou quand il prend fin, rien ne t’est retiré : tes tâches fonctionnent pleinement, et ton héros, tes niveaux et ton expérience restent tels quels. Les tâches faites sans abonnement ne rapportent pas d’expérience, ni sur le moment ni plus tard ; le feu de camp attend que tu te réabonnes.",
        "Si le prix change, Google Play te prévient à l’avance, et lorsque ton consentement est requis, le nouveau prix ne s’applique qu’une fois que tu l’as accepté.",
        "Nous pouvons accorder un accès gratuit à un compte, par exemple aux personnes qui ont testé Oathlight avant sa sortie."
       ]

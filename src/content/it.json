@@ -282,7 +282,7 @@
     "blocks": [
      [
       "p",
-      "Collegare Google Tasks è facoltativo. Si trova su Android nella sezione «Account» della scheda dell’eroe, e Oathlight chiede a Google l’accesso in sola lettura ai tuoi compiti (il permesso tasks.readonly) solo quando tocchi Collega."
+      "Collegare Google Tasks è facoltativo. Viene proposto su Android subito dopo aver dato il nome al tuo primo eroe, in una giornata vuota di «Compiti» e nella sezione «Account» della scheda dell’eroe, e Oathlight chiede a Google l’accesso in sola lettura ai tuoi compiti (il permesso tasks.readonly) solo quando tocchi Collega."
      ],
      [
       "p",
@@ -461,7 +461,7 @@
     "blocks": [
      [
       "p",
-      "I livelli da 1 a 12 sono gratuiti. Dal livello 13 in poi, la strada continua con un abbonamento acquistato tramite Google Play, mensile o annuale. Prima dell’acquisto Google Play mostra il prezzo esatto nella tua valuta, tasse incluse."
+      "I livelli da 1 a 12 sono gratuiti. Dal livello 13 in poi, la crescita del tuo eroe — esperienza, nuovi livelli e forme — e il falò continuano con un abbonamento acquistato tramite Google Play, mensile o annuale. Pianificare e spuntare i compiti resta gratuito a ogni livello. Prima dell’acquisto Google Play mostra il prezzo esatto nella tua valuta, tasse incluse."
      ],
      [
       "ul",
@@ -469,7 +469,7 @@
        "L’abbonamento si rinnova automaticamente alla fine di ogni periodo finché non lo annulli.",
        "Puoi annullarlo in qualsiasi momento in Google Play: *Play Store → il tuo profilo → Pagamenti e abbonamenti → Abbonamenti*. Resta attivo fino alla fine del periodo già pagato. Eliminare l’account Oathlight non lo annulla.",
        "Pagamenti, rinnovi e rimborsi sono gestiti da Google Play secondo le sue condizioni. Se qualcosa è andato storto, scrivi anche a noi.",
-       "Se un abbonamento finisce, non ti viene tolto nulla: eroe, livelli e compiti restano come sono e restano visibili; i nuovi compiti e l’esperienza aspettano che ti abboni di nuovo.",
+       "Senza abbonamento oltre il livello 12, o quando finisce, non ti viene tolto nulla: i tuoi compiti funzionano per intero, e l’eroe, i livelli e l’esperienza restano come sono. I compiti fatti senza abbonamento non danno esperienza, né allora né dopo; il falò aspetta che ti abboni di nuovo.",
        "Se il prezzo cambia, Google Play ti avvisa in anticipo e, dove serve il tuo consenso, il nuovo prezzo si applica solo dopo che l’hai accettato.",
        "Possiamo dare l’accesso gratuito a un account, per esempio a chi ha provato Oathlight prima del lancio."
       ]

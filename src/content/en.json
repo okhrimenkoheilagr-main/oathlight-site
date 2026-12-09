@@ -282,7 +282,7 @@
     "blocks": [
      [
       "p",
-      "Connecting Google Tasks is optional. It is offered on Android in the Account section of the hero’s tab, and Oathlight asks Google for read-only access to your tasks (the tasks.readonly permission) only when you tap Connect."
+      "Connecting Google Tasks is optional. It is offered on Android right after you name your first hero, on an empty day in Tasks and in the Account section of the hero’s tab, and Oathlight asks Google for read-only access to your tasks (the tasks.readonly permission) only when you tap Connect."
      ],
      [
       "p",
@@ -461,7 +461,7 @@
     "blocks": [
      [
       "p",
-      "Levels 1 to 12 are free. From level 13 on, the road continues with a subscription bought through Google Play, monthly or yearly. Before you buy, Google Play shows the exact price in your currency, with any taxes."
+      "Levels 1 to 12 are free. From level 13 on, your hero’s growth — experience, new levels and forms — and Campfire continue with a subscription bought through Google Play, monthly or yearly. Planning and ticking off tasks stays free at every level. Before you buy, Google Play shows the exact price in your currency, with any taxes."
      ],
      [
       "ul",
@@ -469,7 +469,7 @@
        "The subscription renews automatically at the end of each period until you cancel it.",
        "Cancel any time in Google Play: *Play Store → your profile → Payments and subscriptions → Subscriptions*. It stays active until the end of the period already paid. Deleting your Oathlight account does not cancel it.",
        "Payments, renewals and refunds are handled by Google Play under its own terms. If something went wrong, write to us as well.",
-       "If a subscription ends, nothing is taken away: your hero, levels and tasks stay as they are and stay visible; new tasks and experience wait until you subscribe again.",
+       "Without a subscription past level 12, or once one ends, nothing is taken away: your tasks keep working in full, and your hero, levels and experience stay as they are. Tasks done without a subscription bring no experience, then or later; Campfire waits until you subscribe again.",
        "If the price changes, Google Play tells you in advance, and where your consent is required the new price applies only once you accept it.",
        "We may give an account free access, for example to people who tested Oathlight before its release."
       ]

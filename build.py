@@ -23,19 +23,21 @@ PAGES = ['index', 'privacy', 'terms', 'delete', 'safety']
 RELEASED = False
 PLAY_URL = '#'
 # Terms and safety: party members are known by their heroes' names (22 November);
-# terms and the deletion page: the subscription (27 November).
-UPDATED = {'en': '27 November 2026', 'uk': '27 листопада 2026', 'de': '27. November 2026',
-           'fr': '27 novembre 2026', 'es': '27 de noviembre de 2026', 'it': '27 novembre 2026'}
+# terms and the deletion page: the subscription (27 November); terms: the tracker free at every
+# level, growth and Campfire with a subscription (9 December, app 1.6.0).
+UPDATED = {'en': '9 December 2026', 'uk': '9 грудня 2026', 'de': '9. Dezember 2026',
+           'fr': '9 décembre 2026', 'es': '9 de diciembre de 2026', 'it': '9 dicembre 2026'}
 # The privacy policy changes on its own schedule: Google sign-in and the copy of tasks on the phone
 # (20 November); what a party sees — heroes' names (22 November); Google Tasks — who holds the
 # imported tasks, how they are protected and kept (25 November, for Google's OAuth review);
 # a party lasts 24 hours; marks go when the fire goes out, the party 3 days later, after the
-# fire summary (26 November); the subscription — what is kept, how it is checked, how long (27 November).
+# fire summary (26 November); the subscription — what is kept, how it is checked, how long (27 November);
+# where the Google Tasks import is offered — after the first hero's name, an empty day (9 December).
 # Safety standards: party members known by their heroes' names, a 24-hour fire (26 November).
 SAFETY_UPDATED = {'en': '26 November 2026', 'uk': '26 листопада 2026', 'de': '26. November 2026',
                   'fr': '26 novembre 2026', 'es': '26 de noviembre de 2026', 'it': '26 novembre 2026'}
-PRIVACY_UPDATED = {'en': '27 November 2026', 'uk': '27 листопада 2026', 'de': '27. November 2026',
-                   'fr': '27 novembre 2026', 'es': '27 de noviembre de 2026', 'it': '27 novembre 2026'}
+PRIVACY_UPDATED = {'en': '9 December 2026', 'uk': '9 грудня 2026', 'de': '9. Dezember 2026',
+                   'fr': '9 décembre 2026', 'es': '9 de diciembre de 2026', 'it': '9 dicembre 2026'}
 
 
 def updated_on(page, lang):
