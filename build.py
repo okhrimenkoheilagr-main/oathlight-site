@@ -11,6 +11,7 @@ Before the store release, set RELEASED to True and PLAY_URL to the listing.
 """
 import html
 import json
+import os
 import pathlib
 import shutil
 
@@ -135,7 +136,23 @@ def page_index(c, lang):
     cards = ''.join(f'<div class="card"><span class="diamond"></span><h3>{e(t)}</h3><p>{e(p)}</p></div>' for t, p in h['cards'])
     numerals = ['I', 'II', 'III', 'IV']
     steps = ''.join(f'<div class="step"><span class="step__num">{numerals[i]}</span><h3>{e(t)}</h3><p>{e(p)}</p></div>' for i, (t, p) in enumerate(h['steps']))
-    shots = ''.join(f'<figure class="shot"><div class="shot__frame">{e(a)}<br>{e(b)}</div><figcaption>{e(cap)}</figcaption></figure>' for a, b, cap in h['shots'])
+    # Screenshots from the app: Ukrainian for the Ukrainian page, English for the rest
+    # (img/shots/<uk|en>/<n>.webp, in the order of h['shots']). No images yet — no section:
+    # empty frames read as an unfinished site.
+    shot_dir = 'uk' if lang == 'uk' else 'en'
+    shot_files = [f'img/shots/{shot_dir}/{i + 1}.webp' for i in range(len(h['shots']))]
+    have_shots = all(os.path.exists(os.path.join(ROOT, f)) for f in shot_files)
+    shots = ''.join(
+        f'<figure class="shot"><div class="shot__frame"><img src="/{f}" width="540" height="1170" loading="lazy" '
+        f'alt="{e(title)} · {e(alt)}"></div><figcaption>{e(cap)}</figcaption></figure>'
+        for f, (title, alt, cap) in zip(shot_files, h['shots']))
+    shots_section = f'''<section class="section">
+      <div class="shots-head">
+        <h2 class="section__title">{e(h['shotsTitle'])}</h2>
+        <p>{e(h['shotsNote'])}</p>
+      </div>
+      <div class="shots">{shots}</div>
+    </section>''' if have_shots else ''
     # The road, shown with a real hero: the Strategist's five forms, one per ten levels.
     roman = ['I', 'II', 'III', 'IV', 'V']
     form_levels = [1, 10, 20, 30, 40]
@@ -187,13 +204,7 @@ def page_index(c, lang):
       </div>
       <div class="forms">{forms}</div>
     </section>
-    <section class="section">
-      <div class="shots-head">
-        <h2 class="section__title">{e(h['shotsTitle'])}</h2>
-        <p>{e(h['shotsNote'])}</p>
-      </div>
-      <div class="shots">{shots}</div>
-    </section>
+    {shots_section}
     <section id="join" class="section join">
       <div class="join__inner">
         <div class="only-prerelease">

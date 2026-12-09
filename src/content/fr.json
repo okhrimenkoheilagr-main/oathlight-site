@@ -5,7 +5,7 @@
   "terms": "Conditions d’utilisation",
   "delete": "Supprimer ton compte",
   "safety": "Normes de sécurité",
-  "madeQuietly": "Fait sans bruit",
+  "madeQuietly": "Fait en Ukraine",
   "updated": "Dernière mise à jour :",
   "contents": "Sommaire"
  },
@@ -14,60 +14,60 @@
   "failed": "L’envoi n’a pas abouti. Écris plutôt à hello@oathlight.app."
  },
  "home": {
-  "title": "Oathlight — un tracker de tâches qui ne te punit jamais",
-  "description": "Des tâches ordinaires font passer un personnage par cinq formes. Si tu manques un jour, rien ne brûle. Tu n’avances simplement pas.",
+  "title": "Oathlight — le gestionnaire de tâches RPG qui ne te juge pas",
+  "description": "Les tâches du quotidien font progresser ton héros : expérience, niveaux et cinq formes jusqu’au niveau 42. Tu manques un jour ? Personne ne te gronde, et rien ne t’est retiré.",
   "navWhat": "Ce que c’est",
   "navHow": "Comment ça marche",
   "navJoin": "Liste d’attente",
   "eyebrowReleased": "Disponible sur Google Play",
-  "eyebrowPre": "En développement · pas encore sur Google Play",
-  "h1": "Un tracker de tâches qui ne te punit jamais",
-  "lead": "Des tâches ordinaires — les courses, l’e-mail, la promenade — font passer un personnage par cinq formes. Si tu manques un jour, rien ne brûle. Tu n’avances simplement pas.",
+  "eyebrowPre": "Test fermé · bientôt sur Google Play",
+  "h1": "Le gestionnaire de tâches RPG qui ne te juge pas",
+  "lead": "Chaque tâche accomplie — les courses, l’e-mail, la promenade — donne de l’expérience à ton héros. Il monte de niveau et change de forme. Tu manques un jour ? Personne ne te gronde, et rien ne t’est retiré : ton héros t’attend, tout simplement.",
   "emailLabel": "Adresse e-mail",
   "joinButton": "Rejoindre la liste d’attente",
   "formNote": "Un seul e-mail à l’ouverture. Pas de newsletter, pas de pistage, pas de tiers.",
   "storeSmall": "Disponible sur",
-  "storeNote": "Gratuit. D’abord sur Android.",
+  "storeNote": "Les tâches sont gratuites. La progression de ton héros après le niveau 12 vient avec un abonnement.",
   "differentTitle": "Ce qui le rend différent",
   "cards": [
    [
-    "Un personnage qui change",
-    "Cinq formes sur le chemin du niveau 42. Pas une barre qui se remplit — une silhouette qui évolue, assez lentement pour que tu le remarques."
+    "Un héros qui grandit avec toi",
+    "Trois classes, en héros ou en héroïne. Tous les dix niveaux, ton héros change de forme — cinq formes jusqu’au niveau 42. Au niveau 42, il prend sa retraite au Panthéon, et tu en commences un nouveau."
    ],
    [
-    "Rien ne se dégrade",
-    "Pas de dégâts, pas de niveaux perdus, pas de série à briser. Un jour manqué est un jour où tu n’as pas avancé, rien de plus."
+    "Aucun jugement",
+    "Pas de tâches en retard en rouge, pas de séries qu’on a peur de briser, pas de niveaux perdus. Un jour manqué n’est qu’un jour sans expérience, pas un échec."
    ],
    [
-    "Des groupes qui prennent fin",
-    "Vingt-quatre heures aux côtés de deux autres voyageurs, puis le groupe se dissout. Treize marques, aucun mot. Rien à écrire : ni cruauté, ni bavardage."
+    "Un feu de camp pour une journée",
+    "Rejoins un groupe de trois héros pendant 24 heures : les tâches rapportent moitié plus d’expérience, et le feu commun grandit avec les tâches de chacun. On ne communique qu’avec 13 signes, jamais par écrit. Réservé aux adultes."
    ],
    [
-    "Une grande, trois moyennes, cinq petites",
-    "La journée 1-3-5. Neuf emplacements, et la journée est pleine quand ils le sont — pas quand la liste est vide."
+    "La journée 1-3-5",
+    "Une grande tâche, trois moyennes, cinq petites. Neuf places, et la journée est pleine quand elles sont remplies — pas quand la liste est vide. Les tâches en plus sont illimitées."
    ]
   ],
   "howTitle": "Comment ça marche",
   "steps": [
    [
-    "Compose ta journée",
-    "Une grande tâche, trois moyennes, cinq petites. Cela prend une minute et c’est la seule planification que l’appli te demande."
+    "Crée ton héros",
+    "Choisis une classe — Stratège, Pourfendeur ou Éclaireur — et donne un nom à ton héros."
    ],
    [
-    "Fais les choses ordinaires",
-    "Chaque tâche terminée est un poids derrière le personnage. Les grandes tâches pèsent plus, comme il se doit."
+    "Planifie la journée",
+    "Une grande tâche, trois moyennes, cinq petites. Il suffit d’une minute. Un rappel peut être lié à un moment de ta journée, par exemple « après le café du matin »."
    ],
    [
-    "Assieds-toi près d’un feu, ou pas",
-    "Un groupe de trois pendant vingt-quatre heures, où l’on ne se connaît que par le nom de son héros : des marques seulement, réservé aux adultes. Quand il se termine, il disparaît, et personne ne t’attend."
+    "Accomplis tes tâches",
+    "Chaque tâche terminée donne de l’expérience à ton héros ; les plus grandes en donnent davantage. Au fil des niveaux, ton héros change de forme."
    ],
    [
     "Reviens quand tu veux",
-    "Après un jour ou après un mois, ton personnage est exactement là où tu l’as laissé. La progression attend."
+    "Après un jour ou après un mois, ton héros est exactement là où tu l’as laissé. La progression ne s’efface jamais."
    ]
   ],
   "formsTitle": "Un héros, cinq formes",
-  "formsNote": "Le Stratège, du premier niveau au quarantième. Tous les dix niveaux, le héros change de forme.",
+  "formsNote": "Le Stratège du niveau 1 au niveau 40 : tous les dix niveaux, le héros change de forme.",
   "formWord": "Forme",
   "levelWord": "niveau",
   "formsClass": "Stratège",
@@ -91,9 +91,9 @@
    ]
   ],
   "joinTitle": "Sois là dès le premier jour",
-  "joinText": "Laisse une adresse et tu recevras un seul message, quand Oathlight sera sur Google Play. Rien avant.",
+  "joinText": "Laisse ton adresse e-mail et nous t’écrirons une seule fois, quand Oathlight sera sur Google Play. Aucun autre e-mail.",
   "releasedTitle": "Commence par la liste de demain",
-  "releasedText": "Oathlight est sur Google Play. Neuf emplacements, un personnage, aucune pénalité."
+  "releasedText": "Oathlight est sur Google Play. Neuf places par jour, un héros qui grandit, et aucun jugement."
  },
  "delete": {
   "kicker": "Compte",

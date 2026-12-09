@@ -5,7 +5,7 @@
   "terms": "Condiciones de uso",
   "delete": "Eliminar tu cuenta",
   "safety": "Normas de seguridad",
-  "madeQuietly": "Hecho sin ruido",
+  "madeQuietly": "Hecho en Ucrania",
   "updated": "Última actualización:",
   "contents": "Contenido"
  },
@@ -14,60 +14,60 @@
   "failed": "No se pudo enviar. Escribe, por favor, a hello@oathlight.app."
  },
  "home": {
-  "title": "Oathlight: un gestor de tareas que nunca te castiga",
-  "description": "Las tareas corrientes hacen pasar a un personaje por cinco formas. Si fallas un día no se quema nada. Simplemente no avanzas.",
+  "title": "Oathlight — el gestor de tareas RPG que no te juzga",
+  "description": "Las tareas de cada día hacen crecer a tu héroe: experiencia, niveles y cinco formas hasta el nivel 42. ¿Te saltas un día? Nadie te regaña y no pierdes nada.",
   "navWhat": "Qué es",
   "navHow": "Cómo funciona",
   "navJoin": "Lista de espera",
   "eyebrowReleased": "Ya en Google Play",
-  "eyebrowPre": "En desarrollo · aún no está en Google Play",
-  "h1": "Un gestor de tareas que nunca te castiga",
-  "lead": "Las tareas corrientes —la compra, el correo, el paseo— hacen pasar a un personaje por cinco formas. Si fallas un día no se quema nada. Simplemente no avanzas.",
+  "eyebrowPre": "Prueba cerrada · pronto en Google Play",
+  "h1": "El gestor de tareas RPG que no te juzga",
+  "lead": "Cada tarea que terminas —la compra, el correo, el paseo— da experiencia a tu héroe. Sube de nivel y cambia de forma. ¿Te saltas un día? Nadie te regaña y no pierdes nada: tu héroe simplemente te espera.",
   "emailLabel": "Correo electrónico",
   "joinButton": "Unirme a la lista de espera",
   "formNote": "Un solo correo cuando abra. Sin boletines, sin rastreo, sin terceros.",
   "storeSmall": "Disponible en",
-  "storeNote": "Gratis. Primero en Android.",
+  "storeNote": "Las tareas son gratis. El crecimiento de tu héroe después del nivel 12 llega con una suscripción.",
   "differentTitle": "Qué lo hace distinto",
   "cards": [
    [
-    "Un personaje que cambia",
-    "Cinco formas en el camino al nivel 42. No una barra que se llena: una figura que cambia, lo bastante despacio como para que lo notes."
+    "Un héroe que crece contigo",
+    "Tres clases, como héroe o heroína. Cada diez niveles tu héroe cambia de forma: cinco formas hasta el nivel 42. Al llegar al 42 se retira al Salón de la fama y empiezas con uno nuevo."
    ],
    [
-    "Nada se deteriora",
-    "Sin daño, sin niveles perdidos, sin racha que romper. Un día fallado es un día en que no avanzaste, y nada más."
+    "Sin juicios",
+    "Sin tareas vencidas en rojo, sin rachas que te dé miedo romper, sin niveles perdidos. Un día que te saltas es solo un día sin experiencia, no un fracaso."
    ],
    [
-    "Grupos que terminan",
-    "Veinticuatro horas junto a otros dos caminantes, y el grupo se disuelve. Trece marcas, ninguna palabra. Sin nada que escribir no hay crueldad ni charla vacía."
+    "Una hoguera por un día",
+    "Únete a un grupo de tres héroes durante 24 horas: las tareas dan la mitad más de experiencia y el fuego compartido crece con las tareas de todos. Solo os comunicáis con 13 señales, nunca con texto. Solo para adultos."
    ],
    [
-    "Una grande, tres medianas, cinco pequeñas",
-    "El día 1-3-5. Nueve huecos, y el día está lleno cuando ellos lo están, no cuando la lista queda vacía."
+    "El día 1-3-5",
+    "Una tarea grande, tres medianas, cinco pequeñas. Nueve huecos, y el día está completo cuando se llenan, no cuando la lista queda vacía. Las tareas extra no tienen límite."
    ]
   ],
   "howTitle": "Cómo funciona",
   "steps": [
    [
-    "Prepara el día",
-    "Una tarea grande, tres medianas, cinco pequeñas. Lleva un minuto y es la única planificación que te pide la app."
+    "Crea tu héroe",
+    "Elige una clase —Estratega, Matador o Explorador— y ponle nombre a tu héroe."
    ],
    [
-    "Haz las cosas corrientes",
-    "Cada tarea que terminas es peso detrás del personaje. Las tareas grandes pesan más, como debe ser."
+    "Planifica el día",
+    "Una tarea grande, tres medianas, cinco pequeñas. Te lleva un minuto. Puedes vincular un recordatorio a un momento de tu día, como «después del café de la mañana»."
    ],
    [
-    "Siéntate junto a una hoguera, o no",
-    "Un grupo de tres durante veinticuatro horas, donde solo os conocéis por el nombre de vuestros héroes: solo marcas, solo adultos. Cuando termina desaparece, y nadie te espera."
+    "Haz tus tareas",
+    "Cada tarea terminada da experiencia a tu héroe; las más grandes dan más. Con los niveles, tu héroe cambia de forma."
    ],
    [
     "Vuelve cuando quieras",
-    "Tras un día o tras un mes, tu personaje está justo donde lo dejaste. El progreso espera."
+    "Después de un día o de un mes, tu héroe está justo donde lo dejaste. El progreso nunca se pierde."
    ]
   ],
   "formsTitle": "Un héroe, cinco formas",
-  "formsNote": "El Estratega, del primer nivel al cuadragésimo. Cada diez niveles, el héroe cambia de forma.",
+  "formsNote": "El Estratega del nivel 1 al 40: cada diez niveles el héroe cambia de forma.",
   "formWord": "Forma",
   "levelWord": "nivel",
   "formsClass": "Estratega",
@@ -90,10 +90,10 @@
     "Tres caminantes, brevemente, sin una palabra entre vosotros."
    ]
   ],
-  "joinTitle": "Está aquí el primer día",
-  "joinText": "Deja una dirección y recibirás un único aviso, cuando Oathlight esté en Google Play. Nada antes.",
+  "joinTitle": "Sé de los primeros",
+  "joinText": "Deja tu correo y te escribiremos una sola vez, cuando Oathlight esté en Google Play. Ningún otro correo.",
   "releasedTitle": "Empieza por la lista de mañana",
-  "releasedText": "Oathlight está en Google Play. Nueve huecos, un personaje, ningún castigo."
+  "releasedText": "Oathlight ya está en Google Play. Nueve huecos al día, un héroe que crece y ningún juicio."
  },
  "delete": {
   "kicker": "Cuenta",

@@ -5,7 +5,7 @@
   "terms": "Condizioni d’uso",
   "delete": "Elimina il tuo account",
   "safety": "Standard di sicurezza",
-  "madeQuietly": "Fatto in silenzio",
+  "madeQuietly": "Fatto in Ucraina",
   "updated": "Ultimo aggiornamento:",
   "contents": "Indice"
  },
@@ -14,60 +14,60 @@
   "failed": "L’invio non è riuscito. Scrivi invece a hello@oathlight.app."
  },
  "home": {
-  "title": "Oathlight — un task tracker che non ti punisce mai",
-  "description": "I compiti di tutti i giorni fanno passare un personaggio attraverso cinque forme. Se salti un giorno non brucia nulla. Semplicemente non avanzi.",
+  "title": "Oathlight — il task tracker RPG che non ti giudica",
+  "description": "Le attività di ogni giorno fanno crescere il tuo eroe: esperienza, livelli e cinque forme fino al livello 42. Salti un giorno? Nessuno ti rimprovera e non perdi nulla.",
   "navWhat": "Che cos’è",
   "navHow": "Come funziona",
   "navJoin": "Lista d’attesa",
   "eyebrowReleased": "Ora su Google Play",
-  "eyebrowPre": "In sviluppo · non ancora su Google Play",
-  "h1": "Un task tracker che non ti punisce mai",
-  "lead": "I compiti di tutti i giorni — la spesa, l’email, la passeggiata — fanno passare un personaggio attraverso cinque forme. Se salti un giorno non brucia nulla. Semplicemente non avanzi.",
+  "eyebrowPre": "Test chiuso · presto su Google Play",
+  "h1": "Il task tracker RPG che non ti giudica",
+  "lead": "Ogni compito che porti a termine — la spesa, l’e-mail, la passeggiata — dà esperienza al tuo eroe. Sale di livello e cambia forma. Salti un giorno? Nessuno ti rimprovera e non perdi nulla: il tuo eroe ti aspetta, semplicemente.",
   "emailLabel": "Indirizzo email",
   "joinButton": "Entra nella lista d’attesa",
   "formNote": "Una sola email all’apertura. Niente newsletter, niente tracciamento, niente terze parti.",
   "storeSmall": "Disponibile su",
-  "storeNote": "Gratis. Prima su Android.",
+  "storeNote": "I compiti sono gratuiti. La crescita del tuo eroe oltre il livello 12 arriva con un abbonamento.",
   "differentTitle": "Che cosa lo rende diverso",
   "cards": [
    [
-    "Un personaggio che cambia",
-    "Cinque forme sulla strada verso il livello 42. Non una barra che si riempie: una figura che muta, abbastanza lentamente da accorgertene."
+    "Un eroe che cresce con te",
+    "Tre classi, come eroe o eroina. Ogni dieci livelli il tuo eroe cambia forma: cinque forme fino al livello 42. Al 42 si ritira nell’Albo d’oro e ne inizi uno nuovo."
    ],
    [
-    "Nulla si deteriora",
-    "Nessun danno, nessun livello perso, nessuna serie da spezzare. Un giorno saltato è un giorno in cui non sei avanzato, e nient’altro."
+    "Nessun giudizio",
+    "Niente compiti scaduti in rosso, niente serie che hai paura di interrompere, niente livelli persi. Un giorno saltato è solo un giorno senza esperienza, non un fallimento."
    ],
    [
-    "Gruppi che finiscono",
-    "Ventiquattro ore accanto ad altri due viandanti, poi il gruppo si scioglie. Tredici segni, nessuna parola. Niente da scrivere significa niente crudeltà e niente chiacchiere."
+    "Un falò per un giorno",
+    "Unisciti a un gruppo di tre eroi per 24 ore: i compiti danno la metà in più di esperienza e il fuoco comune cresce con i compiti di tutti. Si comunica solo con 13 segni, mai con il testo. Solo per adulti."
    ],
    [
-    "Uno grande, tre medi, cinque piccoli",
-    "La giornata 1-3-5. Nove posti, e la giornata è piena quando lo sono loro, non quando la lista è vuota."
+    "La giornata 1-3-5",
+    "Un compito grande, tre medi, cinque piccoli. Nove posti, e la giornata è piena quando sono pieni, non quando la lista è vuota. I compiti in più sono illimitati."
    ]
   ],
   "howTitle": "Come funziona",
   "steps": [
    [
-    "Imposta la giornata",
-    "Un compito grande, tre medi, cinque piccoli. Richiede un minuto ed è l’unica pianificazione che l’app ti chiede."
+    "Crea il tuo eroe",
+    "Scegli una classe — Stratega, Uccisore o Esploratore — e dai un nome al tuo eroe."
    ],
    [
-    "Fai le cose di tutti i giorni",
-    "Ogni compito che finisci è peso dietro al personaggio. I compiti più grandi pesano di più, come è giusto."
+    "Pianifica la giornata",
+    "Un compito grande, tre medi, cinque piccoli. Basta un minuto. Un promemoria si può legare a un momento della giornata, come «dopo il caffè del mattino»."
    ],
    [
-    "Siediti accanto a un falò, oppure no",
-    "Un gruppo di tre per ventiquattro ore, in cui ci si conosce solo con il nome del proprio eroe: solo segni, solo adulti. Quando finisce non c’è più, e nessuno ti aspetta."
+    "Porta a termine i compiti",
+    "Ogni compito completato dà esperienza al tuo eroe; quelli più grandi ne danno di più. Con i livelli, il tuo eroe cambia forma."
    ],
    [
     "Torna quando vuoi",
-    "Dopo un giorno o dopo un mese, il tuo personaggio è esattamente dove l’hai lasciato. I progressi aspettano."
+    "Dopo un giorno o dopo un mese, il tuo eroe è esattamente dove l’hai lasciato. I progressi non svaniscono mai."
    ]
   ],
   "formsTitle": "Un eroe, cinque forme",
-  "formsNote": "Lo Stratega, dal primo al quarantesimo livello. Ogni dieci livelli l’eroe cambia forma.",
+  "formsNote": "Lo Stratega dal livello 1 al 40: ogni dieci livelli l’eroe cambia forma.",
   "formWord": "Forma",
   "levelWord": "livello",
   "formsClass": "Stratega",
@@ -90,10 +90,10 @@
     "Tre viandanti, per poco, senza una parola tra voi."
    ]
   ],
-  "joinTitle": "Ci sarai dal primo giorno",
-  "joinText": "Lascia un indirizzo e riceverai un solo messaggio, quando Oathlight sarà su Google Play. Niente prima.",
+  "joinTitle": "Sii tra i primi",
+  "joinText": "Lascia la tua e-mail e ti scriveremo una sola volta, quando Oathlight sarà su Google Play. Nessun’altra e-mail.",
   "releasedTitle": "Comincia dalla lista di domani",
-  "releasedText": "Oathlight è su Google Play. Nove posti, un personaggio, nessuna penalità."
+  "releasedText": "Oathlight è su Google Play. Nove posti al giorno, un eroe che cresce e nessun giudizio."
  },
  "delete": {
   "kicker": "Account",

@@ -193,12 +193,40 @@ body[data-glow="false"] .glow { display: none; }
 .form-card img { display: block; width: 100%; height: auto; aspect-ratio: 464 / 576; object-fit: cover; border-radius: 4px; border: 1px solid var(--line-mid); background: var(--surface); }
 .form-card figcaption { font-size: 13px; line-height: 1.4; color: var(--muted); }
 .form-card__num { font-family: var(--serif); font-weight: 600; color: var(--accent); margin-right: 4px; }
+/* ---------- Wide screens: one centred column, nothing hugging the left ----------
+   The page is full-bleed; on a computer its content keeps to 1240px in the middle,
+   and the two places that speak to the reader — the opening and the sign-up at the
+   end — stand centred, form and button included. Phones keep the left edge: long
+   lines read better from it. */
+.site-header, .hero, .section, .join, .site-footer {
+  padding-left: max(var(--pad-x), calc((100% - 1240px) / 2));
+  padding-right: max(var(--pad-x), calc((100% - 1240px) / 2));
+}
+@media (min-width: 760px) {
+  .glow { background: radial-gradient(58% 62% at 50% -8%, rgba(217, 119, 6, .17), rgba(217, 119, 6, .04) 46%, transparent 72%); }
+  .hero__inner { margin: 0 auto; text-align: center; max-width: 920px; }
+  .hero h1 { text-wrap: balance; }
+  .hero .eyebrow { justify-content: center; }
+  .hero .eyebrow::after { content: ''; width: 22px; height: 1px; background: var(--line); }
+  .hero .eyebrow--accent::after { background: var(--accent); }
+  .hero__lead { margin-left: auto; margin-right: auto; }
+  .hero .signup, .join .signup { margin: 0 auto; justify-content: center; max-width: 640px; }
+  .hero__store { justify-content: center; }
+  .join__inner { margin: 0 auto; text-align: center; }
+  .shots { justify-content: center; }
+}
+/* A phone: the sign-up button takes the whole row and may wrap, so a long label
+   (Ukrainian, German) never runs off the screen. */
+@media (max-width: 759px) {
+  .signup .btn { flex: 1 1 100%; white-space: normal; min-height: 52px; height: auto; padding-top: 12px; padding-bottom: 12px; line-height: 1.35; }
+}
+
 @media (max-width: 720px) {
   .forms { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 46%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
   .form-card { scroll-snap-align: start; }
 }
 
-.join { padding: clamp(48px, 7vw, 92px) var(--pad-x); background: linear-gradient(to bottom, rgba(217, 119, 6, .05), transparent 60%); }
+.join { padding: clamp(48px, 7vw, 92px) max(var(--pad-x), calc((100% - 1240px) / 2)); background: linear-gradient(to bottom, rgba(217, 119, 6, .05), transparent 60%); }
 .join__inner { max-width: 600px; }
 .join h2 { font-weight: 500; font-size: clamp(22px, 3.4vw, 34px); line-height: 1.22; margin: 0 0 14px; }
 .join p { margin: 0 0 26px; font-size: 16.5px; line-height: 1.6; color: var(--text-2); }
