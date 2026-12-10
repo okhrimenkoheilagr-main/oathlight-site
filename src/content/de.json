@@ -72,22 +72,27 @@
   "levelWord": "Stufe",
   "formsClass": "Stratege",
   "shotsTitle": "In der App",
-  "shotsNote": "Figurenbilder in Arbeit – das sind Platzhalter",
+  "shotsNote": "So sieht die App heute aus.",
   "shots": [
    [
-    "Figurenansicht",
-    "Ganzkörperbild, Form 3 von 5",
-    "Die Figur auf Stufe 21, auf halbem Weg durch ihre Formen."
+    "Held",
+    "Stratege, Gestalt III, Stufe 23",
+    "Dein Held auf Stufe 23 – die dritte von fünf Gestalten."
    ],
    [
-    "Der Tag",
-    "1-3-5-Aufgabenliste",
-    "Neun Plätze, einmal gefüllt und in Ruhe gelassen."
+    "Heute",
+    "Die Aufgaben des Tages nach Größe",
+    "Eine große Aufgabe, drei mittlere, fünf kleine."
    ],
    [
-    "Dreiergruppe",
-    "dreizehn Zeichen, 24-Stunden-Zähler",
-    "Drei Wanderer, kurz, ohne ein Wort zwischen euch."
+    "Eine Aufgabe",
+    "Eine neue Aufgabe mit ihrem Warum",
+    "Schreib, warum sie zählt – die Erinnerung sagt es dir."
+   ],
+   [
+    "Lagerfeuer",
+    "Eine Gruppe aus drei am Feuer",
+    "Drei Helden, ein Feuer, 24 Stunden."
    ]
   ],
   "joinTitle": "Sei am ersten Tag dabei",

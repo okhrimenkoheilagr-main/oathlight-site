@@ -72,22 +72,27 @@
   "levelWord": "level",
   "formsClass": "Strategist",
   "shotsTitle": "Inside the app",
-  "shotsNote": "Character art in progress — these are placeholders",
+  "shotsNote": "From the app, as it looks today.",
   "shots": [
    [
-    "Character screen",
-    "full-body art, form 3 of 5",
-    "The character at level 21, halfway through its forms."
+    "Hero",
+    "Strategist, form III, level 23",
+    "Your hero at level 23 — the third of five forms."
    ],
    [
-    "The day",
-    "1-3-5 task list",
-    "Nine slots, filled once and left alone."
+    "Today",
+    "Today's tasks by size",
+    "One big task, three medium, five small."
    ],
    [
-    "Party of three",
-    "thirteen marks, 24h counter",
-    "Three wanderers, briefly, without a word between you."
+    "A task",
+    "A new task with its why",
+    "Write why it matters — the reminder says it back."
+   ],
+   [
+    "Campfire",
+    "A party of three by the fire",
+    "Three heroes, one fire, 24 hours."
    ]
   ],
   "joinTitle": "Be there on the first day",

@@ -72,22 +72,27 @@
   "levelWord": "niveau",
   "formsClass": "Stratège",
   "shotsTitle": "Dans l’appli",
-  "shotsNote": "Illustrations des personnages en cours — ce sont des images provisoires",
+  "shotsNote": "L’appli telle qu’elle est aujourd’hui.",
   "shots": [
    [
-    "Écran du personnage",
-    "illustration en pied, forme 3 sur 5",
-    "Le personnage au niveau 21, à mi-chemin de ses formes."
+    "Héros",
+    "Stratège, forme III, niveau 23",
+    "Ton héros au niveau 23 — la troisième de cinq formes."
    ],
    [
-    "La journée",
-    "liste de tâches 1-3-5",
-    "Neuf emplacements, remplis une fois et laissés tranquilles."
+    "Aujourd’hui",
+    "Les tâches du jour par taille",
+    "Une grande tâche, trois moyennes, cinq petites."
    ],
    [
-    "Groupe de trois",
-    "treize marques, compteur de 24 h",
-    "Trois voyageurs, brièvement, sans un mot entre vous."
+    "Une tâche",
+    "Une nouvelle tâche et sa raison",
+    "Écris pourquoi elle compte : le rappel te le redit."
+   ],
+   [
+    "Feu de camp",
+    "Un groupe de trois autour du feu",
+    "Trois héros, un feu, 24 heures."
    ]
   ],
   "joinTitle": "Sois là dès le premier jour",

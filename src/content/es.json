@@ -72,22 +72,27 @@
   "levelWord": "nivel",
   "formsClass": "Estratega",
   "shotsTitle": "Dentro de la app",
-  "shotsNote": "Ilustraciones de personajes en curso: estas son provisionales",
+  "shotsNote": "Así se ve la app hoy.",
   "shots": [
    [
-    "Pantalla del personaje",
-    "ilustración de cuerpo entero, forma 3 de 5",
-    "El personaje en el nivel 21, a medio camino de sus formas."
+    "Héroe",
+    "Estratega, forma III, nivel 23",
+    "Tu héroe en el nivel 23: la tercera de cinco formas."
    ],
    [
-    "El día",
-    "lista de tareas 1-3-5",
-    "Nueve huecos, rellenados una vez y dejados en paz."
+    "Hoy",
+    "Las tareas del día por tamaño",
+    "Una tarea grande, tres medianas, cinco pequeñas."
    ],
    [
-    "Grupo de tres",
-    "trece marcas, contador de 24 h",
-    "Tres caminantes, brevemente, sin una palabra entre vosotros."
+    "Una tarea",
+    "Una tarea nueva con su porqué",
+    "Escribe por qué importa: el recordatorio te lo repite."
+   ],
+   [
+    "Hoguera",
+    "Un grupo de tres junto al fuego",
+    "Tres héroes, un fuego, 24 horas."
    ]
   ],
   "joinTitle": "Sé de los primeros",

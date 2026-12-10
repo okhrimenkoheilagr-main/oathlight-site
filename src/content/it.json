@@ -72,22 +72,27 @@
   "levelWord": "livello",
   "formsClass": "Stratega",
   "shotsTitle": "Dentro l’app",
-  "shotsNote": "Illustrazioni dei personaggi in lavorazione: queste sono provvisorie",
+  "shotsNote": "L’app così com’è oggi.",
   "shots": [
    [
-    "Schermata del personaggio",
-    "illustrazione a figura intera, forma 3 di 5",
-    "Il personaggio al livello 21, a metà delle sue forme."
+    "Eroe",
+    "Stratega, forma III, livello 23",
+    "Il tuo eroe al livello 23: la terza di cinque forme."
    ],
    [
-    "La giornata",
-    "lista di compiti 1-3-5",
-    "Nove posti, riempiti una volta e lasciati stare."
+    "Oggi",
+    "I compiti del giorno per taglia",
+    "Un compito grande, tre medi, cinque piccoli."
    ],
    [
-    "Gruppo di tre",
-    "tredici segni, contatore di 24 ore",
-    "Tre viandanti, per poco, senza una parola tra voi."
+    "Un compito",
+    "Un nuovo compito con il suo perché",
+    "Scrivi perché conta: il promemoria te lo ripete."
+   ],
+   [
+    "Falò",
+    "Un gruppo di tre intorno al fuoco",
+    "Tre eroi, un fuoco, 24 ore."
    ]
   ],
   "joinTitle": "Sii tra i primi",

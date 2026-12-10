@@ -136,14 +136,16 @@ def page_index(c, lang):
     cards = ''.join(f'<div class="card"><span class="diamond"></span><h3>{e(t)}</h3><p>{e(p)}</p></div>' for t, p in h['cards'])
     numerals = ['I', 'II', 'III', 'IV']
     steps = ''.join(f'<div class="step"><span class="step__num">{numerals[i]}</span><h3>{e(t)}</h3><p>{e(p)}</p></div>' for i, (t, p) in enumerate(h['steps']))
-    # Screenshots from the app: Ukrainian for the Ukrainian page, English for the rest
-    # (img/shots/<uk|en>/<n>.webp, in the order of h['shots']). No images yet — no section:
+    # Screenshots from the app: img/shots/<lang>/<n>.webp when taken in that language,
+    # the English ones otherwise, in the order of h['shots']. No images — no section:
     # empty frames read as an unfinished site.
-    shot_dir = 'uk' if lang == 'uk' else 'en'
-    shot_files = [f'img/shots/{shot_dir}/{i + 1}.webp' for i in range(len(h['shots']))]
+    def shot_file(i):
+        own = f'img/shots/{lang}/{i + 1}.webp'
+        return own if os.path.exists(os.path.join(ROOT, own)) else f'img/shots/en/{i + 1}.webp'
+    shot_files = [shot_file(i) for i in range(len(h['shots']))]
     have_shots = all(os.path.exists(os.path.join(ROOT, f)) for f in shot_files)
     shots = ''.join(
-        f'<figure class="shot"><div class="shot__frame"><img src="/{f}" width="540" height="1170" loading="lazy" '
+        f'<figure class="shot"><div class="shot__frame"><img src="/{f}" width="540" height="1076" loading="lazy" '
         f'alt="{e(title)} · {e(alt)}"></div><figcaption>{e(cap)}</figcaption></figure>'
         for f, (title, alt, cap) in zip(shot_files, h['shots']))
     shots_section = f'''<section class="section">
